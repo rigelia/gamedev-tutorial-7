@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://dltqory4o1xju"]
+
+[node name="World 1" type="Node3D" unique_id=1703792463]
+
+[node name="CSGCombiner3D" type="CSGCombiner3D" parent="." unique_id=659033491]
+
+[node name="Room 1" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1732874264]
+use_collision = true
+flip_faces = true
+size = Vector3(2.39, 1.14, 2.925)
+
+[node name="CSGBox3D" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1183267558]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.03670168, 3.9934564)
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="CSGCombiner3D" unique_id=783553847]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2.5048993)

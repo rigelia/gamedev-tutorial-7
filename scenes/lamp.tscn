@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://dcouf5ebbfrlk"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ba3iu"]
+albedo_color = Color(0.15545475, 0.47046012, 0.65132725, 1)
+
+[node name="lamp" type="CSGCombiner3D" unique_id=1130919]
+use_collision = true
+
+[node name="CSGCylinder3D" type="CSGCylinder3D" parent="." unique_id=984473483]
+radius = 0.71
+height = 0.423
+cone = true
+
+[node name="CSGCylinder3D2" type="CSGCylinder3D" parent="." unique_id=2009232964]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5189209, 0)
+radius = 0.161
+height = 1.023
+
+[node name="CSGPolygon3D" type="CSGPolygon3D" parent="." unique_id=1500282913]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6601639, 0)
+polygon = PackedVector2Array(0, 0, 0, 1, 0.32580566, 1.0554123, 0.7932739, 0.003170967)
+mode = 1
+spin_degrees = 360.0
+spin_sides = 8
+material = SubResource("StandardMaterial3D_ba3iu")

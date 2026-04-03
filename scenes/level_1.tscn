@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://chhiye1r3mxyd"]
+
+[ext_resource type="PackedScene" uid="uid://dltqory4o1xju" path="res://scenes/World 1.tscn" id="1_014kd"]
+[ext_resource type="PackedScene" uid="uid://dcouf5ebbfrlk" path="res://scenes/lamp.tscn" id="2_bswci"]
+[ext_resource type="PackedScene" uid="uid://bjvvc4yryfqdq" path="res://scenes/player.tscn" id="3_5xbjy"]
+[ext_resource type="PackedScene" uid="uid://b2ri8kre0x8g6" path="res://scenes/area_trigger.tscn" id="4_4nkto"]
+
+[node name="Level 1" type="Node3D" unique_id=1682560425]
+
+[node name="World 1" parent="." unique_id=1703792463 instance=ExtResource("1_014kd")]
+
+[node name="Room 1" type="CSGBox3D" parent="World 1" unique_id=1983911211]
+use_collision = true
+flip_faces = true
+size = Vector3(2.39, 1.14, 2.925)
+
+[node name="lamp" parent="World 1" unique_id=1130919 instance=ExtResource("2_bswci")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.13, 0, 0)
+
+[node name="Player" parent="." unique_id=1126031358 instance=ExtResource("3_5xbjy")]
+
+[node name="Area Trigger" parent="." unique_id=827376151 instance=ExtResource("4_4nkto")]
